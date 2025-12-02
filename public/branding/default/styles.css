@@ -1,0 +1,101 @@
+/* Default Tenant Branding Styles */
+:root {
+  /* Primary Colors */
+  --tenant-primary-color: #007aff;
+  --tenant-primary-dark: #0051d5;
+  --tenant-primary-light: #4da2ff;
+  
+  /* Secondary Colors */
+  --tenant-secondary-color: #5856d6;
+  --tenant-accent-color: #ff2d55;
+  
+  /* Text Colors */
+  --tenant-text-color: #000000;
+  --tenant-text-secondary: #8e8e93;
+  --tenant-text-inverse: #ffffff;
+  
+  /* Background Colors */
+  --tenant-background-color: #f2f2f7;
+  --tenant-card-background: #ffffff;
+  
+  /* Border & Divider */
+  --tenant-border-color: #c6c6c8;
+  --tenant-divider-color: #e5e5ea;
+  
+  /* Success, Warning, Error */
+  --tenant-success-color: #34c759;
+  --tenant-warning-color: #ff9500;
+  --tenant-error-color: #ff3b30;
+}
+
+/* Logo Styling */
+.tenant-logo {
+  max-width: 200px;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+}
+
+/* Header Styling */
+.tenant-header {
+  background: linear-gradient(135deg, var(--tenant-primary-color), var(--tenant-primary-dark));
+  color: var(--tenant-text-inverse);
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.tenant-name {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin: 1rem 0 0.5rem;
+  color: var(--tenant-text-inverse);
+}
+
+/* Service Card Styling */
+.service-card {
+  background: var(--tenant-card-background);
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.service-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Button Styling */
+.tenant-button-primary {
+  background: var(--tenant-primary-color);
+  color: var(--tenant-text-inverse);
+  border: none;
+  padding: 0.875rem 1.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.tenant-button-primary:hover {
+  background: var(--tenant-primary-dark);
+}
+
+/* Price Styling */
+.service-price {
+  color: var(--tenant-primary-color);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+/* Duration Badge */
+.duration-badge {
+  background: var(--tenant-secondary-color);
+  color: var(--tenant-text-inverse);
+  padding: 0.25rem 0.75rem;
+  border-radius: 16px;
+  font-size: 0.875rem;
+  display: inline-block;
+}
